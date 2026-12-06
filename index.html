@@ -328,6 +328,97 @@
         justify-content: center;
       }
 
+      /* Website pricing */
+      .pricing-head { margin-top: 48px; }
+      .pricing-head h3 {
+        font-size: 24px;
+        font-weight: 800;
+        letter-spacing: -0.015em;
+        margin: 0 0 6px;
+        line-height: 1.25;
+      }
+      .pricing-head p { margin: 0; color: var(--muted); font-size: 17px; }
+      .pricing {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        margin: 24px 0 28px;
+        max-width: 920px;
+        align-items: stretch;
+      }
+      .price-card {
+        background: var(--card);
+        border: 1px solid var(--rule);
+        border-radius: 12px;
+        box-shadow: var(--card-shadow);
+        padding: 28px 26px;
+        display: flex;
+        flex-direction: column;
+      }
+      .price-card .plan-label {
+        margin: 0 0 8px;
+        color: var(--accent);
+        font-size: 14px;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+      }
+      .price-card h4 {
+        font-size: 20px;
+        font-weight: 800;
+        margin: 0 0 14px;
+        line-height: 1.25;
+      }
+      .price-line {
+        display: flex;
+        align-items: baseline;
+        flex-wrap: wrap;
+        gap: 6px 8px;
+        margin: 0 0 6px;
+        padding-bottom: 18px;
+        border-bottom: 1px solid var(--rule);
+      }
+      .price-line .amount {
+        font-size: 42px;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+        line-height: 1;
+      }
+      .price-line .per { color: var(--muted); font-size: 16px; font-weight: 600; }
+      .price-card .gets-label {
+        margin: 18px 0 10px;
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--muted);
+      }
+      .price-card ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        gap: 10px;
+      }
+      .price-card li {
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+        font-size: 16px;
+        line-height: 1.5;
+      }
+      .price-card li .tick {
+        flex: none;
+        width: 22px;
+        height: 22px;
+        margin-top: 2px;
+        border-radius: 50%;
+        background: var(--accent-soft);
+        color: var(--accent);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+
       /* Contact */
       .contact-panel {
         background: var(--card);
@@ -394,6 +485,7 @@
         .cards { grid-template-columns: 1fr; }
         .offer { grid-template-columns: 1fr; padding: 28px 24px; gap: 24px; }
         .checks { grid-template-columns: 1fr; }
+        .pricing { grid-template-columns: 1fr; }
         .band { padding: 30px 26px; }
         .band p { font-size: 21px; }
         .contact-panel { padding: 24px 22px; }
@@ -509,7 +601,38 @@
             <li><span class="tick" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Click-to-call on every page</li>
             <li><span class="tick" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Built for phones first, where most customers find you</li>
           </ul>
-          <p class="intro">Every shop is different, so website pricing is worked out on a quick call once we know what you need.</p>
+          <div class="pricing-head">
+            <h3>Website pricing</h3>
+            <p>One flat price to build it. One optional monthly plan to keep it current.</p>
+          </div>
+          <div class="pricing">
+            <article class="price-card">
+              <p class="plan-label">One time</p>
+              <h4>Website build</h4>
+              <p class="price-line"><span class="amount">$750</span> <span class="per">flat</span></p>
+              <p class="gets-label">What you get</p>
+              <ul>
+                <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Half at signing, half at launch</li>
+                <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>2 free revisions included</li>
+                <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Your site on your own domain</li>
+                <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>You own it</li>
+              </ul>
+            </article>
+            <article class="price-card">
+              <p class="plan-label">Optional care plan</p>
+              <h4>Keep It Current</h4>
+              <p class="price-line"><span class="amount">$49</span> <span class="per">a month</span></p>
+              <p class="gets-label">What you get</p>
+              <ul>
+                <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Hosting and domain renewals handled</li>
+                <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Up to 2 small changes a month (menu items, prices, photos, specials)</li>
+                <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Holiday hours kept up to date</li>
+                <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Monthly check that the site loads and click-to-call works</li>
+                <li><span class="tick" aria-hidden="true"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Month to month, cancel anytime</li>
+              </ul>
+            </article>
+          </div>
+          <p class="intro">If your shop needs more than a standard site, we can talk it through on a quick call.</p>
           <p><a class="btn plain" href="tel:+15082965839">Ask about a website</a></p>
         </div>
       </section>
